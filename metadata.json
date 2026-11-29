@@ -1,0 +1,6 @@
+{
+  "name": "Escape Block",
+  "description": "An addictive and challenging block escape puzzle game with modern aesthetics, classic and color gate modes, power-ups, and endless levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+package com.example
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ExampleRobolectricTest {
+    @Test
+    fun testApp() {
+        assertEquals(4, 2 + 2)
+    }
+}
